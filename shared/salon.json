@@ -1,0 +1,72 @@
+{
+  "name": "Annu Beauty Parlour",
+  "timezone": "Asia/Kolkata",
+  "contact": {
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "address": "",
+    "social": {
+      "Instagram": "",
+      "Facebook": "",
+      "YouTube": "",
+      "Pinterest": ""
+    }
+  },
+  "services": [
+    {
+      "id": "facial-care",
+      "name": "Facial Care",
+      "image": "facial.webp",
+      "alt": "An aesthetician applying a facial mask in a softly lit salon",
+      "description": "Cleansing facials, skin care and face treatments tailored to your skin.",
+      "details": "Talk us through your skin goals and we'll help you choose a cleansing or replenishing facial suited to your skin.",
+      "price": ""
+    },
+    {
+      "id": "bridal-makeup",
+      "name": "Bridal Makeup",
+      "image": "bridal.webp",
+      "alt": "Bride with soft rose makeup and traditional gold jewellery",
+      "description": "Personalised bridal and special occasion makeup for your favourite moments.",
+      "details": "Share your outfit, jewellery and inspiration so we can shape a look around you. Ask about a trial or makeup for other members of your bridal party.",
+      "price": ""
+    },
+    {
+      "id": "hair-services",
+      "name": "Hair Services",
+      "image": "hair.webp",
+      "alt": "A stylist finishing long, glossy brunette waves",
+      "description": "Haircuts, styling and treatments, from everyday polish to occasion hair.",
+      "details": "We'll talk through your hair texture, routine and desired finish before recommending a cut, style or treatment.",
+      "price": ""
+    },
+    {
+      "id": "manicure-pedicure",
+      "name": "Manicure & Pedicure",
+      "image": "nails.webp",
+      "alt": "A glossy dusty-rose manicure against rose silk",
+      "description": "Thoughtful nail care and pampering treatments for hands and feet.",
+      "details": "Choose a manicure or pedicure for shaping, nail care and a finish in your preferred colour.",
+      "price": ""
+    },
+    {
+      "id": "hair-removal",
+      "name": "Hair Removal",
+      "image": "waxing.webp",
+      "alt": "An aesthetician using a wooden applicator for a professional waxing treatment",
+      "description": "Professional waxing with attention to comfort and gentle aftercare.",
+      "details": "Tell us which areas you'd like treated and flag any sensitivity before your visit so we can talk you through the options.",
+      "price": ""
+    },
+    {
+      "id": "spa-services",
+      "name": "Spa Services",
+      "image": "spa.webp",
+      "alt": "Blush spa towels, orchids and a candle on a stone counter",
+      "description": "Relaxing spa treatments for a quiet moment of rest and renewal.",
+      "details": "Let us know how you'd like to spend your time and we'll suggest a spa treatment suited to the pace and experience you want.",
+      "price": ""
+    }
+  ]
+}

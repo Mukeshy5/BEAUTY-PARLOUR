@@ -1,0 +1,53 @@
+{
+  "sample": true,
+  "items": [
+    {
+      "id": "face-cleanser",
+      "name": "Gentle Face Cleanser",
+      "category": "Skin Care",
+      "description": "A light gel cleanser for a daily face-washing routine.",
+      "image": "product-face-cleanser.webp",
+      "price": ""
+    },
+    {
+      "id": "face-mask",
+      "name": "Hydrating Face Mask",
+      "category": "Skin Care",
+      "description": "A creamy rinse-off face mask for a quiet moment of self-care.",
+      "image": "product-face-mask.webp",
+      "price": ""
+    },
+    {
+      "id": "hair-serum",
+      "name": "Smoothing Hair Serum",
+      "category": "Hair Care",
+      "description": "A lightweight finishing serum for the lengths and ends of styled hair.",
+      "image": "product-hair-serum.webp",
+      "price": ""
+    },
+    {
+      "id": "hair-mask",
+      "name": "Conditioning Hair Mask",
+      "category": "Hair Care",
+      "description": "A rich rinse-out conditioner for your weekly wash routine.",
+      "image": "product-hair-mask.webp",
+      "price": ""
+    },
+    {
+      "id": "cuticle-oil",
+      "name": "Nail & Cuticle Oil",
+      "category": "Nail Care",
+      "description": "A brush-on oil for the finishing step of an at-home manicure.",
+      "image": "product-cuticle-oil.webp",
+      "price": ""
+    },
+    {
+      "id": "body-oil",
+      "name": "Body Massage Oil",
+      "category": "Body Care",
+      "description": "A silky body oil for massage or applying after a bath.",
+      "image": "product-body-oil.webp",
+      "price": ""
+    }
+  ]
+}

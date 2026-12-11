@@ -1,0 +1,13 @@
+{
+  "name": "annu-beauty-parlour",
+  "private": true,
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "setup": "npm ci --prefix backend && npm ci --prefix frontend",
+    "dev": "node scripts/dev.mjs",
+    "build": "npm --prefix frontend run build",
+    "lint": "npm --prefix frontend run lint",
+    "start": "node backend/index.js",
+    "appointments": "node backend/list-appointments.js"
+  }
+}
